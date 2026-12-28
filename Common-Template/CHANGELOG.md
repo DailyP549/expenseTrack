@@ -4,6 +4,16 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [Task 02] - 2026-12-28
+
+- **Commit Message**: `chore: establish feature-first architecture`
+- **Changes**:
+  - Established feature-first folder structure (`app/`, `core/`, `features/`), `DeaApp` with `MultiProvider`, `AppRoutes`, and `NavigationProvider`.
+  - Implemented core utilities: `AppConstants`, `AppFailure`/`AppResult`, `CurrencyFormatter` (exact integer-paise INR formatting & parsing), `WeekDateUtils` (calendar-safe Monday–Sunday boundaries across month/year transitions), and `AppValidators`.
+  - Added `**/.kotlin/` to `.gitignore` and verified unit tests in `test/unit/core_utils_test.dart`.
+
+---
+
 ## [Task 01] - 2026-12-28
 
 - **Commit Message**: `chore: initialize Flutter Android application`

@@ -31,15 +31,14 @@ void main() {
   group('WeekDateUtils', () {
     test('computes Monday-to-Sunday boundaries across year change', () {
       // Thu Dec 31, 2026 belongs to Mon Dec 28, 2026 – Sun Jan 3, 2027.
-      final period = WeekDateUtils.weekPeriodFor(DateTime(2026, 12, 31, 23, 59));
+      final period = WeekDateUtils.weekPeriodFor(
+        DateTime(2026, 12, 31, 23, 59),
+      );
       expect(period.start, DateTime(2026, 12, 28));
       expect(period.endInclusive, DateTime(2027, 1, 3));
       expect(period.endExclusive, DateTime(2027, 1, 4));
       expect(period.weekKey, '2026-12-28');
-      expect(
-        WeekDateUtils.formatWeekRange(period),
-        '28 Dec 2026 – 3 Jan 2027',
-      );
+      expect(WeekDateUtils.formatWeekRange(period), '28 Dec 2026 – 3 Jan 2027');
     });
 
     test('handles Sunday 23:59:59 vs next Monday 00:00:00 strictly', () {
