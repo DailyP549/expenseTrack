@@ -4,6 +4,7 @@
 **/.idea/
 **/*.iml
 **/android/.gradle/
+**/android/.kotlin/
 **/android/local.properties
 **/.flutter-plugins-dependencies
 *.cache.dill*

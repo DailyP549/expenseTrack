@@ -1,13 +1,13 @@
-import 'package:dea/main.dart';
+import 'package:dea/app/app.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  testWidgets('DeaBootstrapApp renders initial Material 3 shell', (
+  testWidgets('DeaApp renders architecture bootstrap shell', (
     WidgetTester tester,
   ) async {
-    await tester.pumpWidget(const DeaBootstrapApp());
+    await tester.pumpWidget(const DeaApp());
 
     expect(find.text('DEA – Daily Expense Assistant'), findsOneWidget);
-    expect(find.text('DEA – Weekly Spending Limit'), findsOneWidget);
+    expect(find.text('Weekly Spending Limit & Habit Tracker'), findsOneWidget);
   });
 }
